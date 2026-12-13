@@ -1,0 +1,24 @@
+{
+  "name": "nextjs-rive-animation-example",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "predev": "node scripts/copy-rive-wasm.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/copy-rive-wasm.mjs",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@rive-app/react-canvas": "^4.43.0",
+    "next": "^16.5.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "^5.9.3"
+  }
+}

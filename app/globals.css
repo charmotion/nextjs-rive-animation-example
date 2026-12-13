@@ -1,0 +1,19 @@
+:root { --ink: #1d1d22; --muted: #6b6b73; --paper: #f4f1ea; --card: #fffdf8; --line: #e4dfd4; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1040px; margin: 0 auto; padding: 44px 20px 64px; }
+h1 { font-size: clamp(28px, 4vw, 42px); line-height: 1.1; margin: 0 0 12px; letter-spacing: -0.02em; }
+h2 { font-size: 20px; margin: 40px 0 12px; }
+.lede { color: var(--muted); max-width: 720px; margin: 0 0 8px; }
+.demo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+@media (max-width: 760px) { .demo { grid-template-columns: 1fr; } }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 18px; }
+.card p { margin: 0 0 10px; color: var(--muted); }
+.stage { display: grid; place-items: center; min-height: 300px; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+.label { font-size: 13px; color: var(--muted); margin: 0 0 6px; }
+button { border: 1px solid var(--line); background: #fff; color: var(--ink); border-radius: 999px; padding: 7px 13px; font: inherit; font-size: 14px; cursor: pointer; }
+button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+code { font: 13px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace; }
+a { color: var(--ink); }
+footer { margin-top: 44px; color: var(--muted); font-size: 14px; }
